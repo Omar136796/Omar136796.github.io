@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omar Faruk · Résumé</title>
+  <meta name="description" content="One-page résumé of Omar Faruk: Computer Science & Engineering, BRAC University. Software engineering, AI/ML and data.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* VOICE: plain and scannable. IDEA: a one-page, single-column, ATS-friendly résumé.
+       No tables, columns, icons or images: real text, standard headings, consistent dates. */
+    :root { color-scheme: light; --ink: #111827; --ink-2: #374151; --muted: #6b7280; --line: #d1d5db; --accent: #0e7490; }
+    * { box-sizing: border-box; min-width: 0; }
+    body { margin: 0; background: #eef2f2; color: var(--ink); font: 14.5px/1.5 Inter, Arial, Helvetica, sans-serif; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .bar { position: sticky; top: 0; z-index: 5; background: rgba(255, 255, 255, .92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .bar .in { width: min(100% - 24px, 860px); margin: 0 auto; display: flex; gap: 10px; align-items: center; justify-content: space-between; min-height: 60px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1.5px solid var(--line); background: #fff; color: var(--ink); font: 600 14px Inter, sans-serif; cursor: pointer; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn:hover { text-decoration: none; border-color: var(--accent); }
+    .note { font-size: 13px; color: var(--muted); }
+    .page { width: min(100% - 24px, 860px); margin: 24px auto 48px; background: #fff; border-radius: 12px; box-shadow: 0 10px 40px rgba(17, 24, 39, .08); padding: clamp(22px, 5vw, 48px); }
+    h1 { font-size: 30px; line-height: 1.1; margin: 0; letter-spacing: -.01em; }
+    .headline { margin: 4px 0 6px; font-weight: 600; color: var(--ink-2); }
+    .contact { margin: 0; color: var(--ink-2); font-size: 13.5px; }
+    h2 { font-size: 13.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); margin: 16px 0 6px; padding-bottom: 4px; border-bottom: 1.5px solid var(--ink); }
+    p { margin: 0 0 4px; }
+    .entry { margin-bottom: 8px; }
+    .line { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .line strong { font-weight: 700; }
+    .date { color: var(--ink-2); white-space: nowrap; }
+    .meta { color: var(--ink-2); font-style: italic; }
+    ul { margin: 3px 0 0; padding-left: 18px; }
+    li { margin-bottom: 2px; color: var(--ink-2); }
+    li b { color: var(--ink); }
+    .skills p { color: var(--ink-2); }
+    .skills b { color: var(--ink); }
+    @page { size: A4; margin: 11mm 13mm; }
+    @media print {
+      body, h1, h2, .btn { font-family: Arial, Helvetica, sans-serif !important; }
+      body { background: #fff; font-size: 10.6px; line-height: 1.38; }
+      .bar { display: none; }
+      .page { box-shadow: none; margin: 0; padding: 0; width: 100%; border-radius: 0; }
+      h1 { font-size: 22px; }
+      h2 { font-size: 10.6px; margin: 9px 0 4px; break-after: avoid; }
+      .contact { font-size: 10px; }
+      a { color: var(--ink); }
+      .entry { margin-bottom: 5px; break-inside: avoid; }
+      li { margin-bottom: 1px; }
+    }
+  </style>
+</head>
+<body>
+<div class="bar">
+  <div class="in">
+    <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="index.html">← Portfolio</a><a class="btn" href="cv.html">Full CV</a></span>
+    <span class="note" id="print-note">One page · ATS-friendly PDF</span>
+    <button class="btn primary" type="button" id="print">Download as PDF</button>
+  </div>
+</div>
+
+<main class="page">
+  <header>
+    <h1>Omar Faruk</h1>
+    <p class="headline">Computer Science &amp; Engineering Graduate (January 2027) | Software Engineering · AI/ML · Data</p>
+    <p class="contact">Dhaka, Bangladesh | +880 1757-670358 | <a href="mailto:omar136796@gmail.com">omar136796@gmail.com</a> | <a href="https://omar136796.github.io">omar136796.github.io</a> | <a href="https://github.com/Omar136796">github.com/Omar136796</a></p>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Final-year Computer Science and Engineering student at BRAC University (CGPA 3.98/4.00) who has built full-stack web applications (Java Spring Boot, Python FastAPI, React), deep learning models for natural language processing (NLP), C systems software and Arduino robots. Thesis research on large language model (LLM) security, awarded 5th place at the CSE Thesis Poster Exhibition. Student Tutor for Discrete Mathematics. Currently building data analysis skills in Excel, Power BI, SQL and Python.</p>
+  </section>
+
+  <section class="skills">
+    <h2>Technical Skills</h2>
+    <p><b>Languages:</b> Python, Java, C, C++, JavaScript, SQL, PHP, HTML, CSS, Verilog, x86 Assembly (8086)</p>
+    <p><b>Frameworks &amp; Libraries:</b> Spring Boot, Spring Security, FastAPI, React, Vite, TensorFlow, Keras, scikit-learn, pandas, NumPy, NLTK, Gensim</p>
+    <p><b>Databases &amp; Data:</b> MySQL, PostgreSQL, data cleaning, exploratory data analysis, Excel, Power BI (learning)</p>
+    <p><b>Concepts:</b> REST APIs, JWT authentication, object-oriented programming, data structures and algorithms, machine learning, deep learning, word embeddings, operating systems, computer networking (VLSM, RIPv2, DHCP, DNS), embedded systems (I2C, UART)</p>
+    <p><b>Tools &amp; Platforms:</b> Git, GitHub, GitHub Actions, Postman, Figma, Jupyter, Google Colab, Linux, Cisco Packet Tracer, Wireshark, Arduino, Vercel, Render</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="line"><span><strong>Student Tutor (ST), CSE230: Discrete Mathematics</strong>, BRAC University</span><span class="date">Fall 2026 – Present</span></div>
+      <ul>
+        <li>Tutor all students enrolled in CSE230 who request help, covering logic, proofs, sets, relations, combinatorics and graph theory.</li>
+        <li>Deliver 15 hours of one-to-one and small-group consultations each week (60 hours a month).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="entry">
+      <div class="line"><span><strong>Chhaya: AI Learning Platform</strong> | FastAPI, React, PostgreSQL, Gemini API, OCR.Space</span><span class="date">Summer 2026</span></div>
+      <ul>
+        <li>Built the past-exam-paper module: file upload, OCR text extraction through the OCR.Space API and a side-by-side document viewer.</li>
+        <li>Built Gemini-powered likely-exam-question generation, plus study groups with invitations, join requests and members-only discussion. Deployed on Vercel and Render (team of 4).</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="line"><span><strong>ThesisConnect: Thesis Collaboration Platform</strong> | Java, Spring Boot, Spring Security, JWT, MySQL, React</span><span class="date">Spring 2026</span></div>
+      <ul>
+        <li>Built the profile management REST API (read, update, picture upload, delete) and thesis-group creation across the schema, service, controller and UI layers.</li>
+        <li>Reviewed and merged most of the team's pull requests in a feature-branch Git workflow (team of 4).</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="line"><span><strong>Multi-Class Text Classification</strong> | Python, TensorFlow, Keras, scikit-learn, Gensim</span><span class="date">Fall 2025</span></div>
+      <ul>
+        <li>Classified 153,000 question-answer posts into 10 topics, comparing TF-IDF and Word2Vec (Skip-gram) features across 9 models.</li>
+        <li>Achieved 69.3% accuracy and 0.688 macro F1 with a bidirectional GRU, 8.6 points above the Random Forest baseline.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="line"><span><strong>FocusPal: Study Companion Robot</strong> | Arduino C++, I2C, UART, sensors, servos</span><span class="date">Summer 2026</span></div>
+      <ul>
+        <li>Wrote the core firmware: Pomodoro modes, session tracking and a servo-locked phone compartment, run in a non-blocking loop alongside six sensors.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="line"><span><strong>Unix Shell and File System Checker</strong> | C, POSIX</span><span class="date">Operating Systems</span></div>
+      <ul>
+        <li>Implemented a Unix shell with pipelines, I/O redirection, command chaining, history and signal handling, and an fsck-style consistency checker for a VSFS image.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research</h2>
+    <div class="entry">
+      <div class="line"><span><strong>Attack on LLMs: Mitigating LLM Vulnerabilities in Intellectual Property Applications</strong></span><span class="date">2026</span></div>
+      <ul>
+        <li>Undergraduate thesis on copyright-extraction attacks and machine unlearning. Proposed Adversarial Forget-Set Augmentation for the OBLIVIATE unlearning method, evaluated on Llama-3.1-8B with 2,110 jailbreak prompts.</li>
+        <li><b>5th place, CSE Thesis Poster Exhibition, Fall 2026</b>, BRAC University.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="line"><span><strong>BRAC University</strong>, B.Sc. in Computer Science and Engineering | CGPA 3.98/4.00</span><span class="date">Jan 2023 – Jan 2027</span></div>
+      <p class="meta">Children of Freedom Fighter Scholarship (100% tuition waiver) · BRACU Merit Scholarship</p>
+    </div>
+    <div class="entry">
+      <div class="line"><span><strong>National Ideal College</strong>, Higher Secondary Certificate (Science) | GPA 5.00/5.00</span><span class="date">2021</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications &amp; Activities</h2>
+    <p>Grameenphone Academy: Ace the Aptitude Test; Build an ATS-Winning CV (2026) · General Member, BRAC University Computer Club (BUCC) and Robotics Club (ROBU) · Languages: Bangla (native), English</p>
+  </section>
+</main>
+
+<script>
+{
+  const btn = document.getElementById('print');
+  const note = document.getElementById('print-note');
+  const title = document.title;
+  btn.addEventListener('click', () => {
+    document.title = 'Omar_Faruk_Resume';     // becomes the PDF file name
+    try { window.print(); }
+    catch (e) { note.textContent = 'Use your browser menu: Print → Save as PDF'; }
+  });
+  addEventListener('afterprint', () => { document.title = title; });
+}
+</script>
+</body>
+</html>

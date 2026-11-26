@@ -48,14 +48,19 @@
     .sk span { color: var(--ink-2); font-size: 13px; }
     .hl { background: var(--tint); border-radius: 8px; padding: 2px 6px; font-weight: 600; color: var(--ink); }
     @media (max-width: 720px) { .cols { grid-template-columns: minmax(0, 1fr); gap: 0; } }
-    @page { size: A4; margin: 12mm; }
+    @page { size: A4; margin: 11mm 12mm; }
     @media print {
-      body { background: #fff; font-size: 12px; }
+      body, h1, h2, .btn { font-family: Arial, Helvetica, sans-serif !important; }
+      body { background: #fff; font-size: 11.2px; line-height: 1.42; }
+      .item { margin-bottom: 7px; }
+      .sk { margin-bottom: 4px; }
       .bar { display: none; }
       .page { box-shadow: none; margin: 0; padding: 0; width: 100%; border-radius: 0; }
-      .cols { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 22px; }
+      .cols { display: block; }            /* single column = ATS-friendly reading order */
+      .side { margin-top: 4px; }
+      .side ul.plain li { margin-bottom: 3px; }
       a { color: var(--ink); }
-      h2 { margin-top: 14px; break-after: avoid; }
+      h2 { margin: 11px 0 6px; break-after: avoid; }
       .item h3 { break-after: avoid; }
     }
   </style>
@@ -63,8 +68,8 @@
 <body>
 <div class="bar">
   <div class="in">
-    <a class="btn" href="index.html">← Back to portfolio</a>
-    <span class="note" id="print-note">Tip: Print → Save as PDF for a copy</span>
+    <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="index.html">← Portfolio</a><a class="btn" href="resume.html">1-page résumé</a></span>
+    <span class="note" id="print-note">Saves as a single-column, ATS-friendly PDF</span>
     <button class="btn primary" type="button" id="print">Download as PDF</button>
   </div>
 </div>
@@ -87,7 +92,7 @@
     <div class="main">
       <section>
         <h2>Profile</h2>
-        <p class="summary">Final-year CSE student (CGPA 3.98/4.00) with hands-on work at every layer of computing: digital logic and Arduino robotics, 8086 assembly and C systems programming, enterprise networking, full-stack web apps (Spring Boot, FastAPI, React) and deep learning for NLP. Thesis research on LLM security and machine unlearning; Student Tutor for Discrete Mathematics.</p>
+        <p class="summary">Final-year CSE student (CGPA 3.98/4.00) with hands-on work at every layer of computing: digital logic and Arduino robotics, 8086 assembly and C systems programming, enterprise networking, full-stack web apps (Spring Boot, FastAPI, React) and deep learning for natural language processing (NLP). Thesis research on large language model (LLM) security and machine unlearning; Student Tutor for Discrete Mathematics.</p>
       </section>
 
       <section>
@@ -97,7 +102,7 @@
           <div class="sub">B.Sc. in Computer Science and Engineering · <span class="hl">CGPA 3.98 / 4.00</span></div>
           <ul>
             <li>Children of Freedom Fighter Scholarship (100% tuition waiver); BRACU Merit Scholarship on academic results</li>
-            <li>Relevant courses: Data Structures, Algorithms, Operating Systems, Computer Networks, Database Systems, Artificial Intelligence, NLP, Computer Graphics, Microprocessors, VLSI Design, Software Engineering, Robotics</li>
+            <li>Relevant courses: Data Structures, Algorithms, Operating Systems, Computer Networks, Database Systems, Artificial Intelligence, Natural Language Processing (NLP), Computer Graphics, Microprocessors, VLSI Design, Software Engineering, System Analysis and Design, Robotics</li>
           </ul>
         </div>
         <div class="item">
@@ -215,10 +220,13 @@
 {
   const btn = document.getElementById('print');
   const note = document.getElementById('print-note');
+  const title = document.title;
   btn.addEventListener('click', () => {
+    document.title = 'Omar_Faruk_CV';          // becomes the PDF file name
     try { window.print(); }
     catch (e) { note.textContent = 'Use your browser menu: Print → Save as PDF'; }
   });
+  addEventListener('afterprint', () => { document.title = title; });
 }
 </script>
 </body>
