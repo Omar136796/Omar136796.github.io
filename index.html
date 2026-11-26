@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omar Faruk · Portfolio</title>
+  <meta name="description" content="Omar Faruk: final-year Computer Science & Engineering student at BRAC University. LLM security research, full-stack apps, AI/ML, systems, networks and embedded robotics.">
+  <meta name="theme-color" content="#061418">
+  <meta property="og:title" content="Omar Faruk · Portfolio">
+  <meta property="og:description" content="Final-year CSE student at BRAC University building across the whole stack: from logic circuits to LLMs.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://omar136796.github.io/assets/portrait.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Dark by default; remember the visitor's choice. */
+    try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Omar Faruk, back to top"><span class="logo-mark">OF</span><span>Omar Faruk</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="cv-link" href="cv.html">CV</a></li>
+    </ul>
+    <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Switch to dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="hello"><i class="dot" aria-hidden="true"></i>Graduating January 2027 · Open to opportunities</span>
+          <h1>Hi, I'm Omar <span class="wave" aria-hidden="true">👋</span></h1>
+          <p class="tagline">A final-year CSE student at BRAC University who builds at every layer of the stack, from logic gates to large language models, and loves teaching what he learns.</p>
+          <p class="typed" aria-live="polite"><span id="typed">Researching LLM security</span><span class="caret" aria-hidden="true"></span></p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">See my work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn ghost" href="cv.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>View my CV</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/Omar136796" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.8 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+            <a href="https://www.facebook.com/Omar136796" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21z"/></svg></a>
+            <a href="mailto:omar136796@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          </div>
+        </div>
+
+        <!-- The picture: the full stack, one plate per layer Omar has built at. Click a plate to filter projects. -->
+        <figure class="stack-fig" aria-label="Interactive diagram of the computing stack. Choose a layer to see projects at that layer.">
+          <svg viewBox="0 0 560 580" role="group">
+            <defs>
+              <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter>
+            </defs>
+            <ellipse cx="200" cy="545" rx="190" ry="26" fill="var(--teal)" opacity=".14" filter="url(#glow)"/>
+            <g class="float" id="plates"></g>
+          </svg>
+          <figcaption class="stack-hint">Tap a layer to see what I built there</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats">
+        <div class="stat reveal"><b><span data-count="3.98" data-dec="2">3.98</span><small> / 4.00</small></b><span>CGPA in B.Sc. CSE</span></div>
+        <div class="stat reveal"><b><span data-count="25">25</span><small>+</small></b><span>documented repositories on GitHub</span></div>
+        <div class="stat reveal"><b>5<small>th place</small></b><span>CSE Thesis Poster Exhibition, Fall 2026</span></div>
+        <div class="stat reveal"><b><span data-count="100">100</span><small>%</small></b><span>tuition scholarship for the whole degree</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="band alt" id="about">
+    <div class="wrap about-grid">
+      <figure class="portrait reveal">
+        <img src="assets/portrait.webp" alt="Omar Faruk sitting on a wooden boat on a lake under a cloudy sky" width="800" height="965" loading="lazy">
+        <figcaption><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Dhaka, Bangladesh</figcaption>
+      </figure>
+      <div class="about-text reveal">
+        <span class="kicker">About me</span>
+        <h2>Curious about how things work, all the way down.</h2>
+        <p style="margin-top:18px">I'm <strong>Omar Faruk</strong>, a final-year Computer Science &amp; Engineering student at <strong>BRAC University</strong> with a <strong>3.98 CGPA</strong>. My coursework and projects have taken me through every layer of computing: wiring adders from logic ICs, writing a movie watchlist in 8086 assembly, building a Unix shell in C, designing a six-site network, shipping full-stack web apps, and training neural networks.</p>
+        <p>Right now my thesis looks at <strong>how large language models leak copyrighted text, and how to make them forget it</strong>. This semester I'm also a <strong>Student Tutor for Discrete Mathematics</strong>, where I spend 15 hours a week helping juniors untangle proofs and logic. Explaining ideas simply is how I make sure I really understand them.</p>
+        <p>Next I'm sharpening my <strong>data analysis</strong> skills with Excel, Power BI, SQL and Python. Away from the keyboard, you'll find me watching movies and anime, following cricket and football, or planning the next trip.</p>
+        <div class="facts">
+          <div class="fact"><small>Degree</small><strong>B.Sc. in CSE, BRAC University</strong></div>
+          <div class="fact"><small>Graduating</small><strong>January 2027</strong></div>
+          <div class="fact"><small>Languages</small><strong>Bangla, English</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="band" id="research">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="kicker">Research</span><h2>Attacking LLMs to make them safer</h2>
+        <p>My undergraduate thesis, supervised by Dr. Farig Yousuf Sadeque and co-supervised by Ariyan Hossain.</p></div>
+      </div>
+      <div class="research">
+        <div class="reveal">
+          <div class="badge-award"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg>5th place, CSE Thesis Poster Exhibition, Fall 2026</div>
+          <h3>ATTACK ON LLMS: Mitigating LLM Vulnerabilities in Intellectual Property Applications</h3>
+          <p>Large language models memorise parts of their training data, including copyrighted books, and the right prompt can make them recite it word for word. <em>Machine unlearning</em> is supposed to remove that knowledge, but it is usually tested only with polite questions, not with the jailbreaks real attackers use.</p>
+          <ol class="steps">
+            <li><span><strong>Memorise:</strong> fine-tune Llama-3.1-8B-Instruct with QLoRA until it can recite 16 book chapters.</span></li>
+            <li><span><strong>Attack:</strong> hit it with 2,110 frozen prompts across 17 jailbreak templates, such as role-play, prefilling, multi-turn and encoding.</span></li>
+            <li><span><strong>Defend:</strong> our proposed <strong>Adversarial Forget-Set Augmentation</strong> pairs the attacks that succeed with refusals and feeds them into the OBLIVIATE unlearning objective, so the model forgets the text <em>and</em> the routes to it.</span></li>
+          </ol>
+          <div class="nums">
+            <div class="num"><b>95.3%</b><span>of chapter-start passages recalled verbatim by the memorised model</span></div>
+            <div class="num"><b>1 in 5</b><span>attack prompts extract 50+ consecutive verbatim tokens</span></div>
+            <div class="num"><b>3%</b><span>of attack replies are refusals, so the model rarely says no</span></div>
+          </div>
+          <p class="people">With Md. Mahidad Hossain, Lamia Salsabil Mim and Amiyo Bhowmik · Next: unlearning runs and held-out attack evaluation.</p>
+        </div>
+        <div class="reveal">
+          <button class="poster-btn" type="button" id="poster-btn" aria-label="Open the thesis poster full size">
+            <img src="assets/thesis-poster-thumb.webp" alt="Thesis poster: ATTACK ON LLMS, showing the abstract, methodology, results and example prompts" loading="lazy" width="1200" height="849">
+            <span>View poster full size</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="band alt" id="projects">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><span class="kicker">Projects</span><h2>Things I've built</h2>
+        <p>Team and solo projects from across the stack. Open any card for screenshots, what I built and the code.</p></div>
+      </div>
+      <div class="filters" id="filters" role="toolbar" aria-label="Filter projects"></div>
+      <div class="grid" id="project-grid"></div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="band" id="journey">
+    <div class="wrap">
+      <div class="head reveal"><div><span class="kicker">Journey</span><h2>How I got here</h2></div></div>
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+  </section>
+
+  <!-- TEACHING & COMMUNITY -->
+  <section class="band alt" id="teaching">
+    <div class="wrap">
+      <div class="head reveal"><div><span class="kicker">Teaching &amp; community</span><h2>Learning out loud</h2></div></div>
+      <div class="two">
+        <article class="panel reveal">
+          <h3>Student Tutor, CSE230: Discrete Mathematics</h3>
+          <div class="meta">BRAC University · Department of CSE · Fall 2026</div>
+          <p>I'm the go-to help for <strong>every student taking CSE230</strong> who needs it, from logic and proofs to sets, relations, counting and graphs. The role is pure teaching, with no grading: one-to-one and small-group consultations, working through problems until they click.</p>
+          <div class="meter">
+            <div class="row"><span>Weekly teaching hours</span><span><b>15 h</b> / week</span></div>
+            <div class="bar"><i data-w="100%"></i></div>
+          </div>
+          <div class="meter">
+            <div class="row"><span>Monthly commitment</span><span><b>60 h</b> / month</span></div>
+            <div class="bar"><i data-w="100%"></i></div>
+          </div>
+        </article>
+        <article class="panel reveal">
+          <h3>Clubs</h3>
+          <div class="meta">BRAC University</div>
+          <p>I like being around people who build things, so I'm part of the university's tech and robotics communities.</p>
+          <div class="clubs">
+            <div class="club"><b>BUCC</b><div><strong>BRAC University Computer Club</strong><span>General member</span></div></div>
+            <div class="club"><b>ROBU</b><div><strong>Robotics Club of BRAC University</strong><span>General member</span></div></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="head reveal" style="margin-top:clamp(48px,7vw,80px)"><div><span class="kicker">Recognition</span><h2>Awards &amp; scholarships</h2></div></div>
+      <div class="awards" id="awards"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="band" id="skills">
+    <div class="wrap">
+      <div class="head reveal"><div><span class="kicker">Skills</span><h2>My toolkit</h2><p>Everything here has been used in a real project or lab you can find on my GitHub.</p></div></div>
+      <div class="skills" id="skill-grid"></div>
+      <div class="learning reveal"><strong>Currently learning: data analysis</strong><ul class="chips"><li class="chip">Excel</li><li class="chip">Power BI</li><li class="chip">MySQL</li><li class="chip">Python (pandas)</li></ul></div>
+
+      <div class="head reveal" style="margin-top:clamp(48px,7vw,80px)"><div><span class="kicker">Coursework</span><h2>Lab work, all on GitHub</h2><p>Every lab I've completed, organised and documented, from my first Python notebook to Verilog FSMs.</p></div></div>
+      <div class="labs" id="labs"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="band" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact reveal">
+        <h2>Let's build something together.</h2>
+        <p>Whether it's an internship, a research collaboration, a project idea or just a question about my work, my inbox is open.</p>
+        <div class="c-grid">
+          <div class="c-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <a href="mailto:omar136796@gmail.com" style="color:inherit;text-decoration:none"><small>Email</small><strong>omar136796@gmail.com</strong></a>
+            <button class="copy" type="button" data-copy="omar136796@gmail.com">Copy</button>
+          </div>
+          <div class="c-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            <a href="tel:+8801757670358" style="color:inherit;text-decoration:none"><small>Phone</small><strong>+880 1757-670358</strong></a>
+            <button class="copy" type="button" data-copy="+8801757670358">Copy</button>
+          </div>
+          <a class="c-item" href="https://github.com/Omar136796">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.8 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+            <span><small>GitHub</small><strong>Omar136796</strong></span>
+          </a>
+          <a class="c-item" href="https://www.facebook.com/Omar136796">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21z"/></svg>
+            <span><small>Facebook</small><strong>Omar136796</strong></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Omar Faruk · Built from scratch with HTML, CSS &amp; JavaScript</span>
+    <nav aria-label="Footer"><a href="cv.html">CV</a><a href="https://github.com/Omar136796">GitHub</a><a href="https://www.facebook.com/Omar136796">Facebook</a><a href="#top">Back to top ↑</a></nav>
+  </div>
+</footer>
+
+<button class="icon-btn to-top" id="to-top" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<dialog id="project-dlg" aria-labelledby="dlg-title">
+  <div class="dlg-inner" id="dlg-inner"></div>
+</dialog>
+<dialog id="poster-dlg" class="lightbox" aria-label="Thesis poster">
+  <button class="icon-btn dlg-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <img src="assets/thesis-poster.webp" alt="Thesis poster: ATTACK ON LLMS, full size" loading="lazy">
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
