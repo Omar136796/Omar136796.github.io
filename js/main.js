@@ -207,7 +207,7 @@
 
   const AWARDS = [
     { hl: true, icon: 'medal', title: '5th place, Thesis Poster Exhibition', text: 'CSE Thesis Poster Exhibition, Fall 2026, BRAC University: a curated final round of the best posters from the last two semesters.', note: 'For "ATTACK ON LLMS"' },
-    { icon: 'cap', title: 'CGPA 3.98 / 4.00', text: 'B.Sc. in Computer Science and Engineering, BRAC University.', note: 'Graduating January 2027' },
+    { icon: 'cap', title: 'CGPA 3.97 / 4.00', text: 'B.Sc. in Computer Science and Engineering, BRAC University.', note: 'Graduating January 2027' },
     { icon: 'gift', title: 'Children of Freedom Fighter Scholarship', text: '100% tuition waiver for the entire undergraduate program.', note: 'BRAC University' },
     { icon: 'star', title: 'BRACU Merit Scholarship', text: 'Earned on academic results: a 75% waiver in 8 semesters and 50% in 2 semesters.', note: 'BRAC University' },
     { icon: 'cert', title: 'Grameenphone Academy', text: 'Certificates of Excellence: "Ace the Aptitude Test" and "Build an ATS-Winning CV".', note: 'November 2026' },
