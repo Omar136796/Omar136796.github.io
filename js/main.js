@@ -201,13 +201,12 @@
     { when: 'Fall 2025', title: 'Graphics, NLP and assembly', text: 'A 3D vehicle-combat game in OpenGL, nine-model text classification, and a full app in 8086 assembly.', tags: ['OpenGL', 'Deep learning', '8086'] },
     { when: 'Spring 2026', title: 'Research & software engineering', text: 'Deep into thesis research on LLM security, while building ThesisConnect with Spring Boot, the Pomodoro Bot on Arduino, and VLSI labs in Verilog.', tags: ['Spring Boot', 'Arduino', 'Verilog'] },
     { when: 'Summer 2026', title: 'Shipping bigger things', text: 'Chhaya, an AI learning platform deployed to the web; FocusPal, a study-companion robot; and BoardNet, a six-site enterprise network.', tags: ['FastAPI', 'Robotics', 'Networking'] },
-    { when: 'Fall 2026', title: 'Teaching & recognition', text: 'Appointed Student Tutor for CSE230 Discrete Mathematics. Our thesis poster won 5th place at the CSE Thesis Poster Exhibition (28 October 2026). Completed Grameenphone Academy courses.', tags: ['Student Tutor', '5th place'] },
-    { when: 'January 2027', title: 'Graduation', text: 'B.Sc. in Computer Science and Engineering, and on to what\'s next.', future: true }
+    { when: 'Fall 2026', title: 'Teaching & recognition', text: 'Appointed Student Tutor for CSE230 Discrete Mathematics. Our thesis poster won 5th place at the CSE Thesis Poster Exhibition (28 October 2026). Completed Grameenphone Academy courses.', tags: ['Student Tutor', '5th place'] }
   ];
 
   const AWARDS = [
     { hl: true, icon: 'medal', title: '5th place, Thesis Poster Exhibition', text: 'CSE Thesis Poster Exhibition, Fall 2026, BRAC University: a curated final round of the best posters from the last two semesters.', note: 'For "ATTACK ON LLMS"' },
-    { icon: 'cap', title: 'CGPA 3.97 / 4.00', text: 'B.Sc. in Computer Science and Engineering, BRAC University.', note: 'Graduating January 2027' },
+    { icon: 'cap', title: 'CGPA 3.97 / 4.00', text: 'B.Sc. in Computer Science and Engineering, BRAC University.', note: 'Final-year student' },
     { icon: 'gift', title: 'Children of Freedom Fighter Scholarship', text: '100% tuition waiver for the entire undergraduate program.', note: 'BRAC University' },
     { icon: 'star', title: 'BRACU Merit Scholarship', text: 'Earned on academic results: a 75% waiver in 8 semesters and 50% in 2 semesters.', note: 'BRAC University' },
     { icon: 'cert', title: 'Grameenphone Academy', text: 'Certificates of Excellence: "Ace the Aptitude Test" and "Build an ATS-Winning CV".', note: 'November 2026' },
